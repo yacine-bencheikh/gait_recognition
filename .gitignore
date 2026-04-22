@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# Security — never commit key material
+security/keys/*.key
+
+# Local data (biometric / audit)
+storage/*.db
+logs/*.jsonl
+
+# IDE
+.idea/
+.vscode/
